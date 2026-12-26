@@ -1,0 +1,8 @@
+{
+  "name": "fanth",
+  "description": "Shared configuration, installs all common plugins",
+  "author": {
+    "name": "fanthpl"
+  },
+  "dependencies": ["convex"]
+}

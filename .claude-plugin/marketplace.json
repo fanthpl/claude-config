@@ -1,0 +1,22 @@
+{
+  "name": "fanth",
+  "description": "Shared Claude Code configuration for all projects",
+  "owner": {
+    "name": "fanthpl"
+  },
+  "plugins": [
+    {
+      "name": "fanth",
+      "description": "Shared configuration, installs all common plugins",
+      "source": "./plugins/fanth"
+    },
+    {
+      "name": "convex",
+      "description": "Official Convex plugin",
+      "source": {
+        "source": "github",
+        "repo": "convex/convex-backend-skill"
+      }
+    }
+  ]
+}
